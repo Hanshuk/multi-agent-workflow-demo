@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multi-agent-workflow-demo"
+version = "0.1.0"
+description = "Personal demo: supervised multi-agent workflow with tool calls, memory, and human escalation (simulated model)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+multi-agent-workflow-demo = "app.cli:main"
+
+[tool.setuptools]
+packages = ["app"]
